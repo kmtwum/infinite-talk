@@ -1,0 +1,58 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info
+.eggs
+dist
+build
+*.egg
+
+# Virtual environments
+venv
+env
+.venv
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Temp files
+*.log
+*.tmp
+/tmp
+
+# Large model weights (downloaded in Dockerfile)
+weights/
+
+# Output files
+outputs/
+*.mp4
+*.wav
+*.pt
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+tests/
+pytest_cache/
+.coverage
+
+# Documentation
+docs/
+*.md
+!README.md
